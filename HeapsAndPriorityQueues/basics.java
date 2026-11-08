@@ -12,7 +12,7 @@ class basics{
         pq.offer(0);
         System.out.println(pq);
         //it arranges on the basis of that the children be smaller than the parent
-        System.out.println()
+        System.out.println();
 
     }
 }
